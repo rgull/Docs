@@ -2,9 +2,9 @@
   "name": "spaservicessampleapp",
   "version": "0.0.0",
   "scripts": {
-    "build": "npm run build:vendor && npm run build:custom",
-    "build:custom": "webpack",
-    "build:vendor": "webpack --config webpack.config.vendor.js",
+    "build": "node init && npm run build:vendor && npm run build:custom",
+    "build:custom": "node init && webpack",
+    "build:vendor": "node init && webpack --config webpack.config.vendor.js",
     "test": "karma start ClientApp/test/karma.conf.js"
   },
   "dependencies": {
